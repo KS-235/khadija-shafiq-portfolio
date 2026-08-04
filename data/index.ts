@@ -23,21 +23,20 @@ import type {
 
 export const personalInfo: PersonalInfo = {
   name: 'Khadija Shafiq',
-  title: 'AI Engineer & Software Engineer',
-  tagline: 'Building intelligent systems that scale.',
-  roles: ['AI Engineer', 'Software Engineer', 'Full Stack Developer', 'AI Agent Developer'],
+  title: 'Full-Stack AI Developer & Software Engineer',
+  tagline: 'Building intelligent systems with research-grade rigor.',
+  roles: ['Full-Stack AI Developer', 'Software Engineer', 'ML Researcher', 'Full Stack Developer'],
   summary:
-    "I'm an AI and software engineer who builds intelligent, production-ready systems — from autonomous AI agents to full-stack platforms that scale. I turn complex automation and machine learning workflows into fast, reliable software, blending rigorous engineering with modern, high-performance web development.",
-  location: 'Your City, Country',
+    "I'm a software engineer and independent researcher combining technical breadth with rigorous analytical practice. My final-year research required the systematic design and evaluation of a novel deep learning architecture — benchmarked against 11 established models across three international datasets — and across five years of engineering study I've developed fluency in AI, machine learning, mobile development, database engineering, and web systems.",
+  location: 'Sabadell, Barcelona, Spain',
   email: 'khadijashafiq2325@gmail.com',
   bio: [
-    'First paragraph — your story, passion, and what drives you.',
-    'Second paragraph — your expertise and what you specialise in.',
+    "I'm a Software Engineering graduate (UMT, Pakistan) and independent researcher now based in Barcelona, Spain. My final-year project — an EfficientNetB5-based crowd density estimation architecture — required designing a novel ensemble model, benchmarking it against 11 state-of-the-art methods across three international datasets, and writing the full methodology and results at IEEE publication standard.",
+    "Since then I've built full-stack platforms end to end — from a multilingual corporate site serving four language markets to a bilingual SaaS product with payments and multi-tenant data isolation — alongside native Android apps, relational database design, and a RAG-based AI agent backend. I work comfortably across Python, TypeScript, and the AI/ML stack, and I'm trilingual (Urdu, English, Spanish), which lets me work directly with clients across those language communities.",
   ],
   availableForWork: true,
   resumeUrl: '/resume.pdf',
-  phone: '+1 (555) 000-0000', // TODO: update to your real phone number
-  timezone: 'GMT+5 (PKT)',
+  timezone: 'GMT+1 (CET)',
   responseTime: 'Usually within 24 hours',
   availabilityStatus: 'Available for Opportunities',
 };
@@ -59,44 +58,49 @@ export const expertiseAreas: string[] = [
 // Numeric `value` + `suffix` so QuickStats can animate each number on scroll.
 
 export const stats: Stat[] = [
-  { label: 'Projects Completed', value: 20, suffix: '+' },
-  { label: 'Technologies Used', value: 15, suffix: '+' },
-  { label: 'AI Applications', value: 8, suffix: '+' },
-  { label: 'Learning Mindset', value: 100, suffix: '%' },
+  { label: 'Projects Completed', value: 8, suffix: '' },
+  { label: 'Technologies Used', value: 38, suffix: '' },
+  { label: 'AI & Research Projects', value: 3, suffix: '' },
+  { label: 'Years of Engineering Study', value: 5, suffix: '' },
 ];
 
 // ─── About — journey timeline ─────────────────────────────────────────────────
 
 export const timeline: TimelineItem[] = [
   {
-    id: 'started-programming',
-    title: 'Started Programming',
+    id: 'software-engineering-degree',
+    title: 'Software Engineering Degree',
+    period: '2021 — 2025',
     description:
-      'Wrote my first lines of code and got hooked on turning ideas into working software.',
+      'Built a foundation across algorithms, systems design, databases, and computer science fundamentals at the University of Management and Technology, Pakistan.',
   },
   {
-    id: 'degree',
-    title: 'Software Engineering Degree',
+    id: 'mobile-development',
+    title: 'Mobile Development',
+    period: '2023',
     description:
-      'Built a strong foundation in algorithms, systems design, and computer science fundamentals.',
+      'Shipped a native Android app in Java/Kotlin — activity lifecycle, Material Design UI, SQLite persistence, and REST API integration.',
   },
   {
     id: 'ai-research',
     title: 'AI Research',
+    period: '2025',
     description:
-      'Explored machine learning and NLP, moving from theory into hands-on experimentation.',
+      'Final-year research designing a novel deep learning architecture, benchmarked against 11 state-of-the-art models across three international datasets, written to IEEE publication standard.',
   },
   {
-    id: 'fullstack-development',
-    title: 'Full Stack Development',
+    id: 'fullstack-client-work',
+    title: 'Full-Stack Client Work',
+    period: '2025',
     description:
-      'Shipped end-to-end products — from database design to polished, production-ready interfaces.',
+      'Delivered production platforms end to end — a multilingual corporate site, a bilingual SaaS product with payments, and a RAG-based AI agent backend.',
   },
   {
-    id: 'ai-agent-development',
-    title: 'AI Agent Development',
+    id: 'barcelona',
+    title: 'Based in Barcelona',
+    period: '2025 — Present',
     description:
-      'Now designing autonomous AI agents that reason, plan, and act inside real applications.',
+      'Now based in Sabadell, Barcelona, working trilingually across Urdu-, English-, and Spanish-speaking teams and clients.',
   },
 ];
 
@@ -104,33 +108,38 @@ export const timeline: TimelineItem[] = [
 
 export const achievements: Achievement[] = [
   {
-    id: 'gold-medalist',
-    title: 'Gold Medalist',
-    description: 'Graduated at the top of my class, recognised for academic excellence.',
-    icon: 'trophy',
-  },
-  {
-    id: 'scholarship-holder',
-    title: 'Scholarship Holder',
-    description: 'Awarded a merit-based scholarship for outstanding academic performance.',
-    icon: 'award',
-  },
-  {
-    id: 'ai-projects',
-    title: 'AI Projects',
-    description: 'Built and shipped multiple AI-powered applications from concept to deployment.',
-    icon: 'brain',
-  },
-  {
-    id: 'research-experience',
-    title: 'Research Experience',
-    description: 'Contributed to research exploring practical, real-world applications of machine learning.',
+    id: 'ieee-research-paper',
+    title: 'IEEE-Format Research Paper',
+    description:
+      'Published a full IEEE-format paper on a novel deep learning architecture, benchmarked against 11 state-of-the-art models.',
     icon: 'research',
   },
   {
-    id: 'professional-development',
-    title: 'Professional Development',
-    description: 'Continuously investing in new skills across AI, cloud, and modern engineering.',
+    id: 'three-benchmark-datasets',
+    title: 'Leading Results, 3 Benchmarks',
+    description:
+      'Achieved leading results across all three international benchmark datasets evaluated in the study.',
+    icon: 'trophy',
+  },
+  {
+    id: 'trilingual-practice',
+    title: 'Trilingual Practice',
+    description:
+      'Works fluently in Urdu, English, and Spanish — trilingual for client and cross-border work.',
+    icon: 'award',
+  },
+  {
+    id: 'cross-disciplinary-breadth',
+    title: 'Cross-Disciplinary Breadth',
+    description:
+      'Five years of engineering study spanning AI/ML, mobile development, database engineering, and web systems.',
+    icon: 'brain',
+  },
+  {
+    id: 'production-client-delivery',
+    title: 'Production Client Delivery',
+    description:
+      'Delivered production platforms for real clients — from a quadrilingual corporate site to a bilingual SaaS product.',
     icon: 'growth',
   },
 ];
@@ -148,292 +157,418 @@ export const achievements: Achievement[] = [
 
 export const projects: Project[] = [
   {
-    id: 'ai-agent-platform',
-    title: 'AI Agent Platform',
+    id: 'senior-agent',
+    title: 'Senior Agent — Production AI Backend',
     description:
-      "An autonomous AI agent platform that plans, reasons, and executes multi-step tasks — built on OpenAI's models with a FastAPI backend and a Next.js control interface.",
+      'A production RAG-based AI agent backend — FastAPI on Render, Groq LLaMA inference, local fastembed embeddings, and a Next.js frontend with Supabase authentication.',
     longDescription:
-      'A platform for defining goals in plain language and letting an autonomous agent break them into steps, call the right tools, and carry them out — with a live control interface for watching (and, if needed, interrupting) every decision as it happens.',
+      'A retrieval-augmented generation (RAG) agent with local fastembed embeddings, Groq LLaMA inference, and Supabase authentication — microservices architecture deployed to cloud infrastructure.',
     category: 'ai',
-    tags: ['OpenAI', 'Python', 'FastAPI', 'Next.js'],
+    tags: ['Python', 'FastAPI', 'Groq', 'RAG', 'Supabase', 'Next.js'],
     status: 'completed',
-    year: 2024,
-    duration: '3 months',
+    year: 2025,
     role: 'Solo Developer',
     complexity: 'high',
-    aiModels: ['GPT-4'],
+    aiModels: ['LLaMA (Groq)'],
     highlights: [
-      'Multi-step planning and autonomous task execution',
-      'FastAPI backend orchestrating agent tool calls',
-      'Real-time control interface built with Next.js',
+      'Retrieval-augmented generation (RAG) pipeline with local fastembed embeddings',
+      'Groq LLaMA inference for fast, low-latency responses',
+      'Supabase-authenticated Next.js frontend connected via REST API',
+      'Microservices architecture deployed to cloud infrastructure',
     ],
     featured: true,
-    github: 'https://github.com/khadijashafiq/ai-agent-platform', // TODO: update to your real repo URL
-    caseStudy: '/projects/ai-agent-platform',
+    github: 'https://github.com/KS-235/senior-agent',
+    caseStudy: '/projects/senior-agent',
     problemStatement:
-      "Multi-step workflows — research, data lookups, drafting, cross-checking — still needed a human at every step, even when each individual step was mechanical. Off-the-shelf chatbots could answer questions but couldn't reliably plan a task, use tools, and follow through to completion without constant hand-holding.",
+      "Most LLM demos answer questions in isolation, with no connection to a specific knowledge base and no real deployment story — they don't show how an AI agent actually holds up as a production service with authentication, environment management, and error handling.",
     solution:
-      'I designed a planning-and-execution loop around GPT-4 function calling: the agent breaks a goal into ordered steps, selects a tool for each one from a typed registry, executes it, and re-plans if a step fails — all inside a step budget so it can never run away unsupervised. A FastAPI backend owns that loop and exposes it over a streaming API; a Next.js dashboard subscribes to the stream so every plan, tool call, and result is visible the moment it happens.',
+      "I architected a full production AI agent system end to end: a FastAPI backend on Render integrating Groq's LLaMA for inference, a retrieval-augmented generation (RAG) pipeline using local fastembed embeddings for context-aware responses from a custom knowledge base, and a Next.js frontend with Supabase authentication talking to the backend over a REST API.",
     architecture: [
-      { label: 'Frontend', detail: 'Next.js + Tailwind real-time control dashboard, streaming agent state over Server-Sent Events', icon: 'frontend' },
-      { label: 'Backend', detail: 'FastAPI orchestration layer running the plan → act → observe loop and tool dispatch', icon: 'backend' },
-      { label: 'Database', detail: 'PostgreSQL for run history, step logs, and replayable audit trails', icon: 'database' },
-      { label: 'AI', detail: "OpenAI GPT-4 with function calling for planning and structured tool selection", icon: 'ai' },
-      { label: 'Deployment', detail: 'Dockerized services deployed on Railway, with the dashboard on Vercel', icon: 'deployment' },
+      { label: 'Frontend', detail: 'Next.js frontend with Supabase authentication, calling the backend over REST', icon: 'frontend' },
+      { label: 'Backend', detail: 'FastAPI service deployed on Render, orchestrating retrieval and LLM calls', icon: 'backend' },
+      { label: 'AI', detail: "Groq's LLaMA for inference, with a RAG pipeline over local fastembed embeddings", icon: 'ai' },
+      { label: 'Deployment', detail: 'End-to-end deployment configuration — environment management, CORS, production error handling', icon: 'deployment' },
     ],
     keyFeatures: [
-      'Multi-step autonomous planning and execution',
-      'Structured tool calling via OpenAI function calling',
-      'Real-time run monitoring dashboard',
-      'Automatic retry and re-planning on step failure',
-      'Full audit log of every decision and tool call',
-      'Configurable, typed tool registry',
+      'Retrieval-augmented generation pipeline with local fastembed embeddings',
+      'Groq LLaMA inference for fast responses',
+      'Supabase-authenticated frontend and REST API integration',
+      'Production-grade CORS and error-handling configuration',
     ],
     challenges: [
       {
-        title: 'Preventing runaway planning loops',
+        title: 'Grounding responses in a custom knowledge base',
         description:
-          'An early version of the agent could get stuck re-planning the same failed step indefinitely, burning tokens without making progress.',
+          'Off-the-shelf LLM responses had no connection to the specific knowledge base the agent needed to reason over.',
         solution:
-          'Added a hard step budget per run plus a self-critique checkpoint every few steps, where the agent has to justify continuing — once it can\'t, the run halts and surfaces to the operator instead of looping silently.',
+          'Built a RAG pipeline using local fastembed embeddings to retrieve relevant context before every LLM call, keeping responses grounded rather than purely generative.',
       },
       {
-        title: 'Keeping tool calls structured and reliable',
+        title: 'Deploying a multi-service AI system cleanly',
         description:
-          "Free-form model output occasionally produced malformed arguments that broke tool execution downstream.",
+          'Coordinating a FastAPI backend, an LLM provider, and an authenticated frontend across separate deployment targets introduced real configuration surface area.',
         solution:
-          'Moved every tool to a strict JSON-schema function definition and validated arguments before execution, rejecting and re-prompting on schema mismatches rather than letting bad calls reach real side effects.',
+          'Treated deployment as a first-class part of the build — explicit environment management, CORS configuration, and production-grade error handling on the backend before considering the system done.',
       },
     ],
     results: [
-      { label: 'Task Success Rate', value: '92%', description: 'Runs completed without manual intervention', icon: 'target' },
-      { label: 'Avg. Steps per Task', value: '4.2', description: 'Planning stayed efficient, not exhaustive', icon: 'gauge' },
-      { label: 'Manual Oversight', value: '-70%', description: 'Reduction vs. the fully manual workflow', icon: 'trending' },
+      { label: 'Inference Provider', value: 'Groq LLaMA', description: 'Low-latency LLM inference', icon: 'zap' },
+      { label: 'Architecture', value: 'Microservices', description: 'FastAPI backend + Next.js frontend, deployed separately', icon: 'target' },
     ],
     lessonsLearned: [
-      'A hard step budget is non-negotiable for any autonomous loop — "trust the model" is not a safety mechanism.',
-      'Streaming intermediate state (not just final output) is what actually makes an agent trustworthy to operate.',
-      'Typed tool schemas eliminate an entire category of runtime failures that prompt-engineering alone can\'t fix.',
+      'RAG grounding matters more than model choice for domain-specific accuracy.',
+      'Deployment configuration (CORS, env management, error handling) is as much a part of "done" as the core AI logic.',
     ],
     futureImprovements: [
-      'Add a human-approval gate for high-risk tool calls before execution',
-      'Support parallel tool execution for independent plan steps',
-      'Swap in open-weight models for lower-cost, lower-stakes runs',
+      'Expand the knowledge base ingestion pipeline for more document types',
+      'Add streaming responses for a more responsive chat experience',
     ],
     gallery: [
-      { label: 'Agent Control Dashboard', icon: 'dashboard' },
-      { label: 'Run Timeline & Step Trace', icon: 'timeline' },
-      { label: 'Tool Registry', icon: 'tools' },
-      { label: 'Execution Logs', icon: 'logs' },
+      { label: 'Agent Chat Interface', icon: 'dashboard' },
+      { label: 'RAG Retrieval Flow', icon: 'timeline' },
+    ],
+  },
+  {
+    id: 'efficientnetb5-crowd-density',
+    title: 'EfficientNetB5 Crowd Density Estimation',
+    description:
+      'Final-year IEEE-format research: a novel EfficientNet-B5 + MultiHeadConv ensemble architecture for crowd density estimation, benchmarked against 11 state-of-the-art methods across three international datasets.',
+    longDescription:
+      'Full ML pipeline implementation in Python using Keras and PyTorch on Google Colab Pro — data preprocessing, patch-based augmentation, model training with dynamic learning-rate reduction and early stopping, and heat-map density visualisation output. Trained on an NVIDIA A100 GPU.',
+    category: 'research',
+    tags: ['Python', 'Keras', 'PyTorch', 'EfficientNet', 'Computer Vision'],
+    status: 'completed',
+    year: 2025,
+    role: 'Solo Researcher',
+    complexity: 'high',
+    aiModels: ['EfficientNet-B5'],
+    highlights: [
+      'Novel EfficientNet-B5 + MultiHeadConv ensemble architecture',
+      'Benchmarked against 11 state-of-the-art methods',
+      'Leading results across ShanghaiTech Part A/B and UCF-CC-50',
+      'Trained on NVIDIA A100 GPU via Google Colab Pro',
+      'Full IEEE-format research paper',
+    ],
+    caseStudy: '/projects/efficientnetb5-crowd-density',
+    problemStatement:
+      "Crowd density estimation models are usually evaluated on a single benchmark, which makes it hard to know whether an architecture generalises or just overfits to one dataset's crowd distribution. This final-year research needed to design an architecture and prove it held up across multiple, genuinely different benchmark conditions.",
+    solution:
+      'I proposed a novel ensemble architecture: EfficientNet-B5 for robust feature extraction, feeding into a MultiHeadConv block of three parallel convolutional layers (3×3, 5×5, 7×7 kernels) fused by a 1×1 convolution, enabling simultaneous detection of fine-grained and large-scale crowd patterns. I implemented the full pipeline in Python with Keras and PyTorch, trained it on an NVIDIA A100 GPU via Google Colab Pro, then ran a systematic comparative evaluation against 11 state-of-the-art methods across three international benchmark datasets.',
+    architecture: [
+      { label: 'Feature Extraction', detail: 'EfficientNet-B5 backbone for robust feature extraction', icon: 'ai' },
+      { label: 'Model Head', detail: 'MultiHeadConv block — three parallel conv layers (3×3/5×5/7×7) fused by 1×1 convolution', icon: 'ai' },
+      { label: 'Training', detail: 'Keras + PyTorch pipeline with dynamic learning-rate reduction and early stopping, trained on NVIDIA A100 (Google Colab Pro)', icon: 'backend' },
+      { label: 'Output', detail: 'Heat-map density visualisation output', icon: 'frontend' },
+    ],
+    keyFeatures: [
+      'Novel EfficientNet-B5 + MultiHeadConv ensemble architecture',
+      'Patch-based data augmentation pipeline',
+      'Dynamic learning-rate reduction and early stopping',
+      'Heat-map density visualisation output',
+      'Comparative evaluation against 11 state-of-the-art methods',
+    ],
+    challenges: [
+      {
+        title: 'Detecting both sparse and dense crowds with one model',
+        description:
+          'Fine-grained (sparse) and large-scale (dense) crowd patterns behave very differently, and a single-kernel-size convolution head tends to favour one scale over the other.',
+        solution:
+          'Designed the MultiHeadConv block with three parallel kernel sizes fused by a 1×1 convolution, so the model captures both fine-grained and large-scale patterns simultaneously.',
+      },
+      {
+        title: 'Proving the architecture generalises, not just fits one dataset',
+        description:
+          "A model tuned against a single benchmark can look strong while actually overfitting to that dataset's specific crowd distribution.",
+        solution:
+          'Ran a systematic comparative evaluation against 11 established methods (MCNN, Hydra CNN, Switching CNN, CMTL, CSRNet, SANet, SaCNN, ACSCP, PADNet, DSSINet, SPN) across three genuinely different benchmark datasets.',
+      },
+    ],
+    results: [
+      { label: 'ShanghaiTech Part A', value: 'MSE 0.4257 / MAE 0.4827', icon: 'target' },
+      { label: 'ShanghaiTech Part B', value: 'MSE 0.0824 / MAE 0.1951', icon: 'target' },
+      { label: 'UCF-CC-50', value: 'MSE 3.4562 / MAE 1.6049', icon: 'target' },
+    ],
+    lessonsLearned: [
+      'Evaluating against multiple, structurally different benchmarks is the only real test of whether an architecture generalises.',
+      'Multi-kernel-size fusion is a cheap, effective way to capture patterns at different scales without training separate models.',
+      'Publication-standard technical writing forces a level of methodological rigor that\'s easy to skip in a purely code-first workflow.',
+    ],
+    futureImprovements: [
+      'Extend the ensemble to video for temporal crowd-flow estimation',
+      'Explore knowledge distillation to reduce inference cost for real-time deployment',
+    ],
+    gallery: [
+      { label: 'Architecture Diagram', icon: 'dashboard' },
+      { label: 'Heat-Map Output', icon: 'tools' },
+      { label: 'Benchmark Comparison', icon: 'logs' },
+    ],
+  },
+  {
+    id: 'todo-mobiles',
+    title: 'Todo Mobiles — Business Management SaaS',
+    description:
+      'A bilingual (EN/ES) full-stack SaaS for mobile repair shop management — POS terminal, repair job tracking, customer records, and inventory management.',
+    longDescription:
+      'Full-stack bilingual EN/ES SaaS for mobile repair shop management: POS terminal, complete repair job tracking, customer records, and inventory management, with Stripe payments, Supabase Row Level Security, and Upstash Redis rate limiting.',
+    category: 'fullstack',
+    tags: ['Next.js', 'TypeScript', 'Supabase', 'Stripe', 'Upstash Redis'],
+    status: 'completed',
+    year: 2025,
+    role: 'Solo Developer',
+    complexity: 'high',
+    highlights: [
+      'Bilingual (EN/ES) full-stack platform for mobile repair shop management',
+      'POS terminal, repair job tracking, customer records, and inventory management',
+      'Stripe payment gateway with webhook handling',
+      'Supabase Row Level Security for multi-tenant data isolation',
+      'Upstash Redis API rate limiting and real-time order subscriptions via Supabase',
+    ],
+    github: 'https://github.com/KS-235/nextjs-boilerplate',
+    caseStudy: '/projects/todo-mobiles',
+    problemStatement:
+      'Independent mobile repair shops in Spain needed a single system to manage point-of-sale, repair job tracking, customer records, and inventory — instead of juggling separate spreadsheets and paper tickets — while supporting both Spanish- and English-speaking staff.',
+    solution:
+      'I architected a full-stack, bilingual SaaS on Next.js and TypeScript with Supabase as the backend: Row Level Security for multi-tenant data isolation between shops, real-time order subscriptions so staff see job status changes live, Stripe for end-to-end payment processing with webhook handling, and Upstash Redis for API rate limiting.',
+    architecture: [
+      { label: 'Frontend', detail: 'Next.js + TypeScript, bilingual (EN/ES) interface for POS and job tracking', icon: 'frontend' },
+      { label: 'Backend', detail: 'Supabase — Postgres, Row Level Security for multi-tenant isolation, real-time subscriptions', icon: 'backend' },
+      { label: 'Payments', detail: 'Stripe payment gateway with webhook handling for order status', icon: 'backend' },
+      { label: 'Deployment', detail: 'Upstash Redis for API rate limiting, deployed on Vercel', icon: 'deployment' },
+    ],
+    keyFeatures: [
+      'POS terminal for in-shop transactions',
+      'End-to-end repair job tracking',
+      'Customer records and inventory management',
+      'Stripe payments with webhook handling',
+      'Multi-tenant data isolation via Supabase RLS',
+      'Real-time order status via Supabase subscriptions',
+    ],
+    challenges: [
+      {
+        title: 'Isolating data across multiple shop tenants',
+        description:
+          "A single SaaS instance needed to serve multiple independent repair shops without any risk of one shop seeing another's data.",
+        solution:
+          "Used Supabase's Row Level Security to enforce tenant isolation at the database layer, rather than relying solely on application-level filtering.",
+      },
+      {
+        title: 'Keeping job status updates live without polling',
+        description:
+          'Staff needed to see repair job and order status changes immediately, without refreshing or polling the API.',
+        solution:
+          "Wired up Supabase's real-time subscriptions so job and order updates push to the UI as soon as they happen.",
+      },
+    ],
+    results: [
+      { label: 'Data Isolation', value: 'Row Level Security', description: 'Multi-tenant isolation enforced at the database layer', icon: 'database' },
+      { label: 'Payments', value: 'Stripe + Webhooks', description: 'End-to-end payment processing', icon: 'zap' },
+      { label: 'Languages', value: 'EN / ES', description: 'Fully bilingual interface', icon: 'target' },
+    ],
+    lessonsLearned: [
+      'Row Level Security at the database layer is a much stronger multi-tenant guarantee than application-level filtering alone.',
+      'Real-time subscriptions meaningfully change the UX for operational tools like POS and job tracking.',
+    ],
+    futureImprovements: [
+      'Add offline support for POS terminals with intermittent connectivity',
+      'Expand inventory management with low-stock alerts',
+    ],
+    gallery: [
+      { label: 'POS Terminal', icon: 'cart' },
+      { label: 'Repair Job Tracking', icon: 'dashboard' },
+      { label: 'Inventory Management', icon: 'tools' },
     ],
   },
   {
     id: 'al-fateh-international-website',
-    title: 'Al Fateh International Website',
+    title: 'Al Fateh International — Multilingual Corporate Website',
     description:
-      'A fast, SEO-optimised business website for Al Fateh International, built with Next.js and Tailwind CSS to turn visitors into leads.',
+      'A quadrilingual (English, Spanish, French, German) corporate website for a Spain-based surgical and dental instruments importer, serving international buyers across four language markets.',
     longDescription:
-      'A ground-up rebuild of a trading company\'s web presence — replacing a slow, unindexed site with a fast, structured, search-friendly one designed to convert visitors into inbound leads rather than just describe the business.',
+      'Designed and developed for a Spain-based surgical and dental instruments importer — Next.js static site generation for performance and SEO, internationalisation (i18n) routing architecture, self-hosted fonts for GDPR compliance, and EmailJS serverless contact integration with zero backend infrastructure required.',
     category: 'web',
-    tags: ['Next.js', 'Tailwind', 'SEO'],
+    tags: ['Next.js', 'i18n', 'EmailJS', 'Vercel'],
     status: 'completed',
-    year: 2023,
-    duration: '3 weeks',
-    role: 'Solo Developer',
-    complexity: 'low',
+    year: 2025,
+    role: 'Freelance Developer',
+    complexity: 'medium',
     highlights: [
-      'SEO-optimised for organic search visibility',
-      'Fully responsive across every device',
-      'Fast load times via Next.js static optimisation',
+      'Quadrilingual site — English, Spanish, French, German',
+      'Next.js static site generation for performance and SEO',
+      'Internationalisation (i18n) routing architecture',
+      'Self-hosted fonts for GDPR compliance',
+      'EmailJS serverless contact integration — zero backend infrastructure',
     ],
-    github: 'https://github.com/khadijashafiq/al-fateh-international-website', // TODO: update to your real repo URL
     caseStudy: '/projects/al-fateh-international-website',
     problemStatement:
-      "The client's existing site was slow, unindexed by search engines, and gave visitors no clear way to get in touch — most traffic bounced before finding the contact details, and the business had no visibility in organic search for the products it traded.",
+      'A Spain-based surgical and dental instruments importer needed a web presence that could serve buyers across four language markets without the operational overhead of a traditional backend or a CMS to maintain.',
     solution:
-      'I rebuilt the site on Next.js with static generation for every marketing page, semantic HTML and structured metadata for SEO, and a streamlined information architecture that puts the contact path within one click from anywhere on the site. Tailwind kept the design consistent and the build lean enough to load fast even on slower connections.',
+      'I designed and built a quadrilingual corporate site on Next.js with static site generation for every locale, a dedicated i18n routing architecture, self-hosted fonts to keep the site GDPR-compliant without third-party font requests, and EmailJS for serverless contact-form handling — so the whole site ships with zero backend infrastructure to operate or secure.',
     architecture: [
-      { label: 'Frontend', detail: 'Next.js (static generation) + Tailwind CSS, fully responsive across breakpoints', icon: 'frontend' },
-      { label: 'Deployment', detail: 'Deployed on Vercel with automatic preview builds per change', icon: 'deployment' },
+      { label: 'Frontend', detail: 'Next.js static site generation across four locales, with dedicated i18n routing', icon: 'frontend' },
+      { label: 'Backend', detail: 'EmailJS for serverless contact-form handling — no backend required', icon: 'backend' },
+      { label: 'Deployment', detail: 'Self-hosted fonts for GDPR compliance, deployed on Vercel', icon: 'deployment' },
     ],
     keyFeatures: [
-      'SEO-optimised metadata and semantic structure',
-      'Fully responsive design across every device',
-      'Statically generated pages for fast load times',
-      'Clear, one-click contact and lead-capture path',
-      'Optimised Core Web Vitals',
+      'Four fully localised language markets (EN/ES/FR/DE)',
+      'Static generation for fast loads and strong SEO',
+      'GDPR-compliant self-hosted fonts',
+      'Serverless contact form via EmailJS',
+      'Zero backend infrastructure to operate',
     ],
     challenges: [
       {
-        title: 'Winning organic visibility from zero',
+        title: 'Serving four language markets without a CMS',
         description:
-          'The previous site had no meaningful search presence, so there was no existing SEO equity to build on.',
+          'The client needed real per-language content and routing, not a single page run through machine translation.',
         solution:
-          'Rebuilt the information architecture around the actual search terms customers use, added structured data and per-page metadata, and used static generation so every page indexes fast and cleanly.',
+          'Built a dedicated i18n routing architecture in Next.js so each locale is a first-class, statically generated route, keeping content and SEO metadata distinct per language.',
+      },
+      {
+        title: 'Staying GDPR-compliant without sacrificing typography',
+        description:
+          'Loading fonts from third-party CDNs at request time raises GDPR concerns for EU-based clients.',
+        solution:
+          'Self-hosted every font used on the site, removing third-party font requests entirely while keeping the same typography.',
       },
     ],
     results: [
-      { label: 'Lighthouse Performance', value: '96/100', icon: 'gauge' },
-      { label: 'Page Load Time', value: '<1.2s', description: 'First contentful paint on 4G', icon: 'zap' },
-      { label: 'Fully Responsive', value: '100%', description: 'Across mobile, tablet, and desktop', icon: 'devices' },
+      { label: 'Language Markets', value: '4', description: 'English, Spanish, French, German', icon: 'target' },
+      { label: 'Backend Infrastructure', value: 'Zero', description: 'Fully static + serverless contact handling', icon: 'zap' },
     ],
     lessonsLearned: [
-      'Static generation is an easy, high-leverage win for content that doesn\'t change per request.',
-      'SEO work pays off fastest when it\'s designed into the information architecture, not bolted on after launch.',
+      'Static generation plus a dedicated i18n router scales cleanly to multiple language markets without a CMS.',
+      'Self-hosting fonts is a small change with an outsized compliance benefit for EU-facing sites.',
     ],
     futureImprovements: [
       'Add a lightweight CMS so the client can update content without a redeploy',
-      'Add multilingual support for the regions the business trades in',
+      'Add structured data per locale for stronger international SEO',
     ],
     gallery: [
       { label: 'Homepage', icon: 'dashboard' },
-      { label: 'Services Overview', icon: 'tools' },
-      { label: 'Mobile View', icon: 'mobile' },
-      { label: 'Contact Page', icon: 'mail' },
+      { label: 'Language Switcher', icon: 'tools' },
+      { label: 'Contact Form', icon: 'mail' },
     ],
   },
   {
-    id: 'django-ecommerce-platform',
-    title: 'Django E-commerce Platform',
+    id: 'aks-store',
+    title: 'AKS Store — Enterprise E-Commerce Platform',
     description:
-      'A full-featured e-commerce platform with product catalogue, cart, and checkout flows, built on Django with a Bootstrap storefront and SQLite persistence.',
-    longDescription:
-      'A complete online storefront — catalogue, cart, checkout, and an admin back office — built to understand e-commerce end-to-end: data modelling, session-based cart state, order flow, and the operational tooling a real store needs behind the scenes.',
+      'A full-stack e-commerce system with secure authentication, RBAC, product catalogue, customer reviews and Q&A, full payment checkout pipeline, and a promotion engine.',
     category: 'fullstack',
-    tags: ['Python', 'Django', 'SQLite', 'Bootstrap'],
+    tags: ['Full Stack', 'REST API', 'RBAC'],
     status: 'completed',
-    year: 2023,
-    duration: '2 months',
+    year: 2024,
+    role: 'Solo Developer',
+    complexity: 'high',
+    highlights: [
+      'Secure authentication and role-based access control (RBAC)',
+      'Product catalogue with customer reviews and Q&A',
+      'Full payment checkout pipeline',
+      'Promotion engine',
+      'Production-ready patterns and REST architecture throughout',
+    ],
+  },
+  {
+    id: 'data-science-jobs-salaries-2024',
+    title: 'Data Science Jobs & Salaries 2024',
+    description:
+      'A predictive ML framework on a real-world labour market dataset from Glassdoor — comparative training and evaluation of regression and classification models for salary forecasting.',
+    category: 'ai',
+    tags: ['Python', 'Scikit-learn', 'Pandas', 'Machine Learning'],
+    status: 'completed',
+    year: 2024,
     role: 'Solo Developer',
     complexity: 'medium',
     highlights: [
-      'Full product catalogue with cart and checkout flows',
-      'Django backend with SQLite persistence',
-      'Bootstrap storefront for a clean shopping experience',
-    ],
-    github: 'https://github.com/khadijashafiq/django-ecommerce-platform', // TODO: update to your real repo URL
-    caseStudy: '/projects/django-ecommerce-platform',
-    problemStatement:
-      'Building a convincing e-commerce experience means getting a lot of interlocking pieces right at once — product variants, cart state that survives navigation, an order pipeline, and an admin workflow for managing inventory — without any one of them becoming a bottleneck for the others.',
-    solution:
-      "I modelled the catalogue, cart, and order pipeline as Django apps with a clear ownership boundary between them, used Django's session framework for cart persistence across the browsing session, and built the storefront on Bootstrap for a fast, familiar shopping UI. Django's built-in admin was extended into a lightweight back office for managing products and orders.",
-    architecture: [
-      { label: 'Frontend', detail: 'Django templates + Bootstrap storefront, server-rendered for simplicity and speed', icon: 'frontend' },
-      { label: 'Backend', detail: 'Django (Python) handling catalogue, cart, checkout, and order logic', icon: 'backend' },
-      { label: 'Database', detail: 'SQLite for product, cart, and order persistence', icon: 'database' },
-      { label: 'Deployment', detail: 'WSGI deployment with static assets served separately', icon: 'deployment' },
-    ],
-    keyFeatures: [
-      'Full product catalogue with categories and search',
-      'Session-persistent shopping cart',
-      'Multi-step checkout flow',
-      'Order history and status tracking',
-      'Admin dashboard for products and orders',
-      'User authentication and account management',
-    ],
-    challenges: [
-      {
-        title: 'Keeping cart state consistent across sessions',
-        description:
-          'Cart contents needed to survive page navigation and, ideally, a return visit — without requiring an account.',
-        solution:
-          "Used Django's session framework to persist cart state server-side, keyed to the session, and merged session carts into the user's account cart automatically on login.",
-      },
-      {
-        title: 'Modelling products with variants cleanly',
-        description:
-          'Products with size/colour variants needed distinct stock and pricing without duplicating the base product data.',
-        solution:
-          'Split the schema into a base Product model and a related Variant model, so catalogue queries stay simple while stock and pricing are tracked at the variant level.',
-      },
-    ],
-    results: [
-      { label: 'Checkout Completion', value: '3-step flow', description: 'Down from a 5-step baseline design', icon: 'gauge' },
-      { label: 'Core Flows Covered', value: '100%', description: 'Catalogue → cart → checkout → order', icon: 'target' },
-      { label: 'Admin Time Saved', value: 'Est. 40%', description: 'Vs. manual order tracking in spreadsheets', icon: 'trending' },
-    ],
-    lessonsLearned: [
-      "Django's admin is a genuinely fast way to bootstrap operational tooling instead of building a back office from scratch.",
-      'Session-based cart state is simple to reason about, but merge-on-login needs explicit handling or you silently lose items.',
-    ],
-    futureImprovements: [
-      'Integrate a real payment gateway (Stripe) for live checkout',
-      'Move the storefront to a decoupled frontend with the Django app as a pure API',
-      'Add product reviews and recommendation logic',
-    ],
-    gallery: [
-      { label: 'Product Catalogue', icon: 'dashboard' },
-      { label: 'Shopping Cart', icon: 'cart' },
-      { label: 'Checkout Flow', icon: 'checkout' },
-      { label: 'Admin Dashboard', icon: 'tools' },
+      'Real-world labour market dataset from Glassdoor',
+      'Comparative training of multiple regression and classification models',
+      'Salary forecasting across roles and geographic regions',
     ],
   },
   {
     id: 'airline-reservation-system',
-    title: 'Airline Reservation System',
+    title: 'Airline Reservation System — Relational Database Design',
     description:
-      'A desktop airline reservation system for managing flights, seats, and bookings, built in C++ with a MySQL database for reliable, structured data handling.',
+      'A fully normalised relational database for airline flight, seat, and booking management — complete EER diagram, relational model, and advanced SQL query suite in SQL Server.',
     longDescription:
-      'A desktop application for managing an airline\'s core operations — flights, seat inventory, and passenger bookings — built to get hands-on with relational data modelling and structured system design outside of a web context.',
-    category: 'desktop',
-    tags: ['C++', 'MySQL'],
+      'Fully normalised relational database across 7 tables: complete EER diagram, relational model, and advanced SQL query suite — aggregate functions, all join types, subqueries, and integrity constraints in SQL Server.',
+    category: 'research',
+    tags: ['SQL Server', 'Database Design', 'EER Modeling'],
     status: 'completed',
-    year: 2022,
-    duration: '6 weeks',
+    year: 2023,
     role: 'Solo Developer',
     complexity: 'medium',
     highlights: [
-      'Flight, seat, and booking management',
-      'Structured relational data modelled in MySQL',
-      'Built in C++ for reliable desktop performance',
+      'Fully normalised relational database across 7 tables',
+      'Complete EER diagram and relational model',
+      'Advanced SQL query suite — aggregates, all join types, subqueries',
+      'Referential integrity constraints enforced in SQL Server',
     ],
-    github: 'https://github.com/khadijashafiq/airline-reservation-system', // TODO: update to your real repo URL
     caseStudy: '/projects/airline-reservation-system',
     problemStatement:
-      'Airline booking involves several tightly coupled entities — flights, seat maps, and passenger reservations — that all need to stay consistent under concurrent changes (a seat can\'t be double-booked) while remaining fast to query from a desktop client.',
+      "Airline booking involves several tightly coupled entities — flights, seats, and passenger reservations — that need to stay consistent (a seat can't be double-booked) while supporting the kind of ad-hoc reporting queries a real airline's operations team would run.",
     solution:
-      'I designed a normalized MySQL schema for flights, seats, and bookings with foreign-key constraints enforcing referential integrity, and built a C++ desktop client on top of it that handles seat selection, booking, and cancellation through transactional queries — so a seat is only ever marked booked once the transaction actually commits.',
+      'I designed a fully normalised relational database across 7 tables in SQL Server, starting from a complete EER diagram and relational model, then built an advanced SQL query suite covering aggregate functions, every join type, subqueries, and integrity constraints to enforce referential integrity across flights, seats, and bookings.',
     architecture: [
-      { label: 'Frontend', detail: 'C++ console/desktop interface for flight search, seat selection, and booking', icon: 'frontend' },
-      { label: 'Backend', detail: 'C++ application logic handling booking rules and validation', icon: 'backend' },
-      { label: 'Database', detail: 'MySQL with a normalized schema for flights, seats, and bookings', icon: 'database' },
-      { label: 'Deployment', detail: 'Standalone compiled desktop executable', icon: 'deployment' },
+      { label: 'Database', detail: 'SQL Server — 7 normalised tables modelling flights, seats, and bookings', icon: 'database' },
+      { label: 'Modelling', detail: 'Complete EER diagram and relational model as the design foundation', icon: 'database' },
     ],
     keyFeatures: [
-      'Flight search and scheduling',
-      'Real-time seat availability and selection',
-      'Booking creation, modification, and cancellation',
-      'Referential-integrity-enforced relational schema',
-      'Passenger record management',
+      'Complete EER diagram and relational model',
+      '7-table normalised schema',
+      'Advanced SQL query suite — aggregates, joins, subqueries',
+      'Referential integrity constraints across all relationships',
     ],
     challenges: [
       {
-        title: 'Preventing double-booked seats',
+        title: 'Normalising without over-fragmenting the schema',
         description:
-          'Two bookings racing for the same seat could both succeed if availability checks and inserts weren\'t treated as one unit.',
+          'Airline data has many natural relationships — over-normalising risks a schema that\'s technically correct but painful to query.',
         solution:
-          'Wrapped the seat-check-and-book sequence in a single database transaction with a uniqueness constraint on (flight, seat), so a conflicting booking fails at the database level instead of relying on application logic alone.',
+          'Modelled the EER diagram first, validating each relationship against real query patterns (seat availability, booking history) before finalising the relational schema at 7 tables.',
+      },
+      {
+        title: 'Enforcing booking integrity at the schema level',
+        description: 'A seat should never be assignable to two bookings at once.',
+        solution:
+          'Used referential integrity and uniqueness constraints in SQL Server so conflicting bookings are rejected by the database itself, not just application logic.',
       },
     ],
     results: [
-      { label: 'Booking Accuracy', value: '100%', description: 'No double-booked seats under testing', icon: 'target' },
-      { label: 'Core Entities Modelled', value: '3', description: 'Flights, seats, and bookings, fully normalized', icon: 'database' },
-      { label: 'Query Response', value: '<50ms', description: 'For seat availability lookups', icon: 'zap' },
+      { label: 'Tables', value: '7', description: 'Fully normalised schema', icon: 'database' },
+      { label: 'Query Suite', value: 'Aggregates + All Joins + Subqueries', description: 'Advanced SQL across the full schema', icon: 'target' },
     ],
     lessonsLearned: [
-      'Data integrity constraints belong in the database schema, not just in application-level checks.',
-      'Designing the relational model first made every feature after it — search, booking, cancellation — much simpler to implement correctly.',
+      'Designing the EER diagram against real query patterns first prevents a "technically normalised but hard to query" schema.',
+      'Integrity constraints belong in the database schema, not just application-level checks.',
     ],
     futureImprovements: [
-      'Add a GUI layer (Qt) on top of the existing booking logic',
+      'Add a thin API layer over the schema for a real booking application to consume',
       'Support multi-leg itineraries and connecting flights',
-      'Expose the booking engine as a service other clients could call',
     ],
     gallery: [
-      { label: 'Flight Search', icon: 'dashboard' },
-      { label: 'Seat Map', icon: 'seatmap' },
-      { label: 'Booking Confirmation', icon: 'checkout' },
-      { label: 'Database Schema', icon: 'database' },
+      { label: 'EER Diagram', icon: 'database' },
+      { label: 'Relational Model', icon: 'dashboard' },
+      { label: 'Query Suite', icon: 'logs' },
+    ],
+  },
+  {
+    id: 'android-mobile-application',
+    title: 'Android Mobile Application',
+    description:
+      'A native Android app in Java/Kotlin — activity lifecycle management, Material Design UI, SQLite local persistence, and RESTful API integration.',
+    category: 'desktop',
+    tags: ['Java', 'Kotlin', 'Android Studio', 'SQLite'],
+    status: 'completed',
+    year: 2023,
+    role: 'Solo Developer',
+    complexity: 'medium',
+    highlights: [
+      'Activity lifecycle management',
+      'Material Design UI',
+      'SQLite local persistence',
+      'RESTful API integration',
+      'MVC architecture with RecyclerView and adaptive multi-screen layouts',
     ],
   },
 ];
@@ -483,6 +618,33 @@ export const skills: Skill[] = [
     yearsOfExperience: 3,
     projectCount: 4,
     icon: 'cpp',
+  },
+  {
+    name: 'Java',
+    category: 'languages',
+    level: 'intermediate',
+    description: 'Native Android application development with activity lifecycle management.',
+    yearsOfExperience: 1,
+    projectCount: 1,
+    icon: 'java',
+  },
+  {
+    name: 'Kotlin',
+    category: 'languages',
+    level: 'intermediate',
+    description: 'Modern Android development alongside Java, MVC architecture with RecyclerView.',
+    yearsOfExperience: 1,
+    projectCount: 1,
+    icon: 'kotlin',
+  },
+  {
+    name: 'PHP',
+    category: 'languages',
+    level: 'intermediate',
+    description: 'Server-side scripting for classic LAMP/XAMPP-stack web development.',
+    yearsOfExperience: 1,
+    projectCount: 1,
+    icon: 'php',
   },
 
   // Frontend
@@ -620,6 +782,25 @@ export const skills: Skill[] = [
     projectCount: 9,
     icon: 'pandas',
   },
+  {
+    name: 'Keras',
+    category: 'ai',
+    level: 'intermediate',
+    description: 'High-level deep learning API used alongside PyTorch for the FYP research pipeline.',
+    yearsOfExperience: 1,
+    projectCount: 1,
+    icon: 'keras',
+    featured: true,
+  },
+  {
+    name: 'Scikit-learn',
+    category: 'ai',
+    level: 'intermediate',
+    description: 'Classical ML models for regression and classification tasks.',
+    yearsOfExperience: 2,
+    projectCount: 2,
+    icon: 'sklearn',
+  },
 
   // Databases
   {
@@ -640,6 +821,25 @@ export const skills: Skill[] = [
     projectCount: 6,
     icon: 'sqlite',
   },
+  {
+    name: 'SQL Server',
+    category: 'databases',
+    level: 'advanced',
+    description: 'Normalised relational schema design — EER diagrams, joins, and integrity constraints.',
+    yearsOfExperience: 2,
+    projectCount: 1,
+    icon: 'sqlserver',
+  },
+  {
+    name: 'Supabase',
+    category: 'databases',
+    level: 'advanced',
+    description: 'Postgres backend-as-a-service — auth, row-level security, and real-time subscriptions.',
+    yearsOfExperience: 1,
+    projectCount: 2,
+    icon: 'supabase',
+    featured: true,
+  },
 
   // Cloud
   {
@@ -659,6 +859,15 @@ export const skills: Skill[] = [
     yearsOfExperience: 2,
     projectCount: 5,
     icon: 'docker',
+  },
+  {
+    name: 'Render',
+    category: 'cloud',
+    level: 'intermediate',
+    description: 'Deployment platform for Python/FastAPI backend services.',
+    yearsOfExperience: 1,
+    projectCount: 1,
+    icon: 'render',
   },
 
   // DevOps
@@ -700,6 +909,43 @@ export const skills: Skill[] = [
     projectCount: 9,
     icon: 'postman',
   },
+  {
+    name: 'Android Studio',
+    category: 'tools',
+    level: 'intermediate',
+    description: 'Native Android development — layout editor, emulator, and adaptive multi-screen layouts.',
+    yearsOfExperience: 1,
+    projectCount: 1,
+    icon: 'androidstudio',
+  },
+  {
+    name: 'XAMPP',
+    category: 'tools',
+    level: 'intermediate',
+    description: 'Local Apache/MySQL/PHP development environment for classic web stacks.',
+    yearsOfExperience: 1,
+    projectCount: 1,
+    icon: 'xampp',
+  },
+  {
+    name: 'Google Colab',
+    category: 'tools',
+    level: 'advanced',
+    description: 'GPU-accelerated notebooks (NVIDIA A100) for training and evaluating deep learning models.',
+    yearsOfExperience: 1,
+    projectCount: 1,
+    icon: 'colab',
+  },
+  {
+    name: 'Canva',
+    category: 'tools',
+    level: 'advanced',
+    description: 'Brand identity, social media graphics, and campaign creative — Canva Design School certified.',
+    yearsOfExperience: 2,
+    projectCount: 5,
+    icon: 'canva',
+    featured: true,
+  },
 ];
 
 /** Display order + labels for the Skills section's category navigation. */
@@ -735,17 +981,15 @@ export const education: Education[] = [
     id: 'bs-software-engineering',
     degree: 'Bachelor of Science',
     field: 'Software Engineering',
-    institution: 'Your University Name', // TODO: update to your real institution
-    location: 'Your City, Country',
-    startYear: 2020,
-    endYear: 2024,
-    grade: '3.9 CGPA', // TODO: update to your real CGPA
+    institution: 'University of Management and Technology (UMT)',
+    location: 'Sialkot Campus, Pakistan',
+    startYear: 2021,
+    endYear: 2025,
     description:
-      'Focused on algorithms, systems design, and applied machine learning, with a final-year project in autonomous AI agents.',
+      'Coursework spanning theoretical foundations (algorithms, discrete mathematics, theory of computation, compiler construction), software engineering methodology, database and web systems, computer networks and information security, AI/ML and computer vision, and Android mobile development.',
     achievements: [
-      "Dean's List — every semester",
-      'Gold Medalist — top of graduating class',
-      'Full-tuition merit scholarship',
+      'Final-year project: IEEE-format research paper on a novel deep learning architecture for crowd density estimation',
+      'Systematic comparative evaluation against 11 state-of-the-art methods across three international benchmark datasets',
     ],
   },
 ];
@@ -755,61 +999,104 @@ export const education: Education[] = [
 // Credential" CTA disabled (with a "Soon" hint) until it's set, exactly like
 // `ViewDetailsButton` does for projects without a `caseStudy` yet.
 
+// `date` uses month "01" as a placeholder where the CV only lists a year —
+// update to the real month once known.
 export const certificates: Certificate[] = [
   {
-    id: 'deep-learning-specialization',
-    title: 'Deep Learning Specialization',
-    issuer: 'DeepLearning.AI',
-    date: '2024-03',
-    credentialId: 'XXXX-XXXX-XXXX', // TODO: update to your real credential ID
-    category: 'Artificial Intelligence',
-    skills: ['TensorFlow', 'Neural Networks', 'Python'],
+    id: 'software-engineering-job-simulation',
+    title: 'Software Engineering Job Simulation',
+    issuer: 'Forage',
+    date: '2024-01',
+    category: 'Software Engineering',
+    skills: ['Software Engineering'],
   },
   {
-    id: 'machine-learning-stanford',
-    title: 'Machine Learning',
-    issuer: 'Stanford Online',
-    date: '2023-11',
-    credentialId: 'XXXX-XXXX-XXXX', // TODO: update to your real credential ID
-    category: 'Artificial Intelligence',
-    skills: ['Python', 'scikit-learn', 'NumPy'],
+    id: 'ux-design-introduction',
+    title: 'UX Design Introduction',
+    issuer: 'Forage',
+    date: '2024-01',
+    category: 'UX/Design',
+    skills: ['UX Design'],
   },
   {
-    id: 'aws-cloud-practitioner',
-    title: 'AWS Certified Cloud Practitioner',
-    issuer: 'Amazon Web Services',
-    date: '2023-08',
-    expiryDate: '2026-08',
-    credentialId: 'XXXX-XXXX-XXXX', // TODO: update to your real credential ID
-    category: 'Cloud',
-    skills: ['AWS', 'Cloud Architecture'],
+    id: 'personal-banking-job-simulation',
+    title: 'Personal Banking Job Simulation',
+    issuer: 'Forage',
+    date: '2024-01',
+    category: 'Finance',
+    skills: ['Personal Banking'],
   },
   {
-    id: 'meta-frontend-developer',
-    title: 'Meta Front-End Developer',
-    issuer: 'Meta',
-    date: '2023-05',
-    credentialId: 'XXXX-XXXX-XXXX', // TODO: update to your real credential ID
-    category: 'Frontend',
-    skills: ['React', 'JavaScript', 'UI/UX'],
+    id: 'digital-marketing-12-modules',
+    title: 'Digital Marketing — 12 Modules',
+    issuer: 'Enablers',
+    date: '2024-01',
+    category: 'Marketing',
+    skills: ['Digital Marketing'],
   },
   {
-    id: 'python-for-everybody',
-    title: 'Python for Everybody Specialization',
-    issuer: 'University of Michigan',
-    date: '2022-09',
-    credentialId: 'XXXX-XXXX-XXXX', // TODO: update to your real credential ID
-    category: 'Programming',
-    skills: ['Python', 'Databases', 'APIs'],
+    id: 'android-app-development',
+    title: 'Android App Development',
+    issuer: 'Coursera',
+    date: '2023-01',
+    category: 'Mobile Development',
+    skills: ['Android', 'Java', 'Kotlin'],
   },
   {
-    id: 'google-project-management',
-    title: 'Google Project Management',
-    issuer: 'Google',
-    date: '2022-04',
-    credentialId: 'XXXX-XXXX-XXXX', // TODO: update to your real credential ID
-    category: 'Professional Development',
-    skills: ['Agile', 'Project Planning'],
+    id: 'canva-design-school',
+    title: 'Canva Design School Certification',
+    issuer: 'Canva',
+    date: '2024-01',
+    category: 'Design',
+    skills: ['Canva', 'Graphic Design'],
+  },
+  {
+    id: 'social-media-marketing',
+    title: 'Social Media Marketing',
+    issuer: 'Coursera',
+    date: '2024-01',
+    category: 'Marketing',
+    skills: ['Social Media Marketing'],
+  },
+  {
+    id: 'chatgpt-playground-beginners',
+    title: 'ChatGPT Playground for Beginners',
+    issuer: 'Self-paced',
+    date: '2023-01',
+    category: 'AI Tools',
+    skills: ['ChatGPT', 'Prompt Engineering'],
+  },
+  {
+    id: 'build-full-website-wordpress',
+    title: 'Build a Full Website — WordPress',
+    issuer: 'Coursera',
+    date: '2023-01',
+    category: 'Web Development',
+    skills: ['WordPress'],
+  },
+  {
+    id: 'getting-started-microsoft-excel',
+    title: 'Getting Started with Microsoft Excel',
+    issuer: 'Coursera',
+    date: '2023-01',
+    category: 'Data & Productivity',
+    skills: ['Excel'],
+  },
+  {
+    id: 'excel-financial-statements-dataviz',
+    title: 'Excel — Financial Statements & Data Viz',
+    issuer: 'Microsoft',
+    date: '2023-01',
+    category: 'Data & Productivity',
+    skills: ['Excel', 'Data Visualization'],
+  },
+  {
+    id: 'visualising-data-with-microsoft',
+    title: 'Visualising Data with Microsoft',
+    issuer: 'Coursera',
+    date: '2023-01',
+    category: 'Data Visualization',
+    skills: ['Data Visualization', 'Microsoft Power BI'],
   },
 ];
 
@@ -820,54 +1107,47 @@ export const certificates: Certificate[] = [
 
 export const milestones: Achievement[] = [
   {
-    id: 'gold-medal',
-    title: 'Gold Medal',
-    description: 'Graduated at the top of the class, recognised for outstanding academic performance.',
-    icon: 'medal',
-  },
-  {
-    id: 'deans-list',
-    title: "Dean's List",
-    description: 'Placed on the honour roll every semester for sustained academic excellence.',
-    icon: 'deans-list',
-  },
-  {
-    id: 'scholarship',
-    title: 'Scholarship',
-    description: 'Awarded a full-tuition, merit-based scholarship for exceptional results.',
-    icon: 'scholarship',
-  },
-  {
-    id: 'research',
-    title: 'Research',
-    description: 'Contributed to research exploring real-world applications of machine learning.',
+    id: 'ieee-publication',
+    title: 'IEEE-Format Publication',
+    description:
+      'Authored a full IEEE-format research paper — literature review, methodology, experimental protocol, and comparative analysis.',
     icon: 'research',
   },
   {
-    id: 'academic-excellence',
-    title: 'Academic Excellence',
-    description: 'Consistently ranked among the top of the cohort across every major coursework.',
+    id: 'benchmark-study',
+    title: '11-Model Benchmark Study',
+    description:
+      'Systematically evaluated a novel deep learning architecture against 11 state-of-the-art methods across three international datasets.',
     icon: 'academic-excellence',
   },
   {
-    id: 'leadership',
-    title: 'Leadership',
-    description: 'Led student and project teams, coordinating delivery across cross-functional groups.',
-    icon: 'leadership',
+    id: 'production-delivery',
+    title: 'Production-Grade Delivery',
+    description:
+      'Shipped production platforms for real clients — payments, multi-tenant data isolation, and quadrilingual content.',
+    icon: 'competition',
   },
   {
-    id: 'competition',
-    title: 'Competition',
-    description: 'Placed among the top teams in university-level programming and hackathon competitions.',
-    icon: 'competition',
+    id: 'trilingual',
+    title: 'Trilingual Proficiency',
+    description:
+      'Works fluently across Urdu, English, and Spanish for cross-border client and team collaboration.',
+    icon: 'medal',
+  },
+  {
+    id: 'engineering-practice',
+    title: 'Five Years of Engineering Practice',
+    description:
+      'Sustained academic and independent technical practice across AI, mobile, database, and web systems.',
+    icon: 'scholarship',
   },
 ];
 
 export const certificationStats: Stat[] = [
-  { label: 'Certificates Earned', value: certificates.length, suffix: '+' },
-  { label: 'Awards & Honors', value: milestones.length, suffix: '' },
-  { label: 'Research Projects', value: 3, suffix: '+' },
-  { label: 'Completed Applications', value: 20, suffix: '+' },
+  { label: 'Certificates Earned', value: certificates.length, suffix: '' },
+  { label: 'Milestones', value: milestones.length, suffix: '' },
+  { label: 'Research Papers', value: 2, suffix: '' },
+  { label: 'Benchmark Datasets', value: 3, suffix: '' },
 ];
 
 // ─── Engineering / Open Source ───────────────────────────────────────────────
@@ -875,67 +1155,42 @@ export const certificationStats: Stat[] = [
 // (components/skills/SkillData.ts) so the repo cards reuse the exact same
 // brand-icon registry as the Skills section instead of a third icon map.
 
+// `stars` is 0 pending a real GitHub API fetch — no real star counts were
+// available at data-entry time, and 0 is the honest default rather than an
+// invented number. Repos without a confirmed real URL are intentionally
+// left out rather than guessed.
 export const pinnedRepos: PinnedRepo[] = [
   {
-    id: 'ai-agent-platform',
-    name: 'ai-agent-platform',
+    id: 'senior-agent',
+    name: 'senior-agent',
     description:
-      "Autonomous AI agent platform that plans, reasons, and executes multi-step tasks on OpenAI's models with a FastAPI backend.",
+      "Production RAG-based AI agent backend — FastAPI on Render, Groq LLaMA inference, local fastembed embeddings, Supabase-authenticated Next.js frontend.",
     language: 'python',
-    stars: 24,
-    updatedAt: '2026-06-18',
-    url: 'https://github.com/khadijashafiq/ai-agent-platform', // TODO: update to your real repo URL
-    topics: ['ai-agents', 'fastapi', 'openai'],
+    stars: 0,
+    updatedAt: '2025-06-01',
+    url: 'https://github.com/KS-235/senior-agent',
+    topics: ['rag', 'fastapi', 'ai-agents'],
   },
   {
-    id: 'portfolio-foundation',
-    name: 'portfolio-foundation',
+    id: 'nextjs-boilerplate',
+    name: 'nextjs-boilerplate',
+    description:
+      'Todo Mobiles — bilingual (EN/ES) business management SaaS for mobile repair shops: POS, job tracking, Stripe payments, Supabase RLS.',
+    language: 'typescript',
+    stars: 0,
+    updatedAt: '2025-07-01',
+    url: 'https://github.com/KS-235/nextjs-boilerplate',
+    topics: ['nextjs', 'supabase', 'saas'],
+  },
+  {
+    id: 'khadija-shafiq-portfolio',
+    name: 'khadija-shafiq-portfolio',
     description: 'This portfolio — a Next.js 15 + Tailwind site built on a reusable, typed component and data-layer foundation.',
     language: 'typescript',
-    stars: 12,
-    updatedAt: '2026-07-20',
-    url: 'https://github.com/khadijashafiq/portfolio-foundation', // TODO: update to your real repo URL
+    stars: 0,
+    updatedAt: '2026-07-28',
+    url: 'https://github.com/KS-235/khadija-shafiq-portfolio',
     topics: ['nextjs', 'design-system'],
-  },
-  {
-    id: 'django-ecommerce-platform',
-    name: 'django-ecommerce-platform',
-    description: 'Full-featured e-commerce platform with catalogue, cart, and checkout flows on Django with SQLite persistence.',
-    language: 'python',
-    stars: 15,
-    updatedAt: '2026-05-02',
-    url: 'https://github.com/khadijashafiq/django-ecommerce-platform', // TODO: update to your real repo URL
-    topics: ['django', 'ecommerce'],
-  },
-  {
-    id: 'cli-automation-toolkit',
-    name: 'cli-automation-toolkit',
-    description: 'A small collection of Python CLI utilities for automating repetitive data and file-processing tasks.',
-    language: 'python',
-    stars: 8,
-    updatedAt: '2026-04-11',
-    url: 'https://github.com/khadijashafiq/cli-automation-toolkit', // TODO: update to your real repo URL
-    topics: ['cli', 'automation'],
-  },
-  {
-    id: 'airline-reservation-system',
-    name: 'airline-reservation-system',
-    description: 'Desktop airline reservation system for flights, seats, and bookings, built in C++ with a MySQL database.',
-    language: 'cpp',
-    stars: 9,
-    updatedAt: '2025-11-30',
-    url: 'https://github.com/khadijashafiq/airline-reservation-system', // TODO: update to your real repo URL
-    topics: ['desktop', 'mysql'],
-  },
-  {
-    id: 'al-fateh-international-website',
-    name: 'al-fateh-international-website',
-    description: 'SEO-optimised business website for a trading company, built with Next.js and Tailwind CSS.',
-    language: 'typescript',
-    stars: 6,
-    updatedAt: '2025-09-14',
-    url: 'https://github.com/khadijashafiq/al-fateh-international-website', // TODO: update to your real repo URL
-    topics: ['nextjs', 'seo'],
   },
 ];
 
@@ -953,12 +1208,12 @@ export const engineeringStats: Stat[] = [
   // Aligned with the equivalent claims in `stats` (About) and
   // `certificationStats` (Certifications) so the same numbers never
   // contradict each other across the page.
-  { label: 'Projects Built', value: 20, suffix: '+' },
-  { label: 'Technologies Used', value: 15, suffix: '+' },
-  { label: 'Repositories', value: 25, suffix: '+' },
-  { label: 'Years Learning', value: 4, suffix: '+' },
-  { label: 'AI Applications', value: 8, suffix: '+' },
-  { label: 'Research Projects', value: 3, suffix: '+' },
+  { label: 'Projects Built', value: 8, suffix: '' },
+  { label: 'Technologies Used', value: 38, suffix: '' },
+  { label: 'Repositories', value: pinnedRepos.length, suffix: '' },
+  { label: 'Years Learning', value: 5, suffix: '' },
+  { label: 'AI & Research Projects', value: 3, suffix: '' },
+  { label: 'Research Papers', value: 2, suffix: '' },
 ];
 
 export const engineeringPrinciples: Achievement[] = [

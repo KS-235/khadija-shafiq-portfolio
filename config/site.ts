@@ -7,11 +7,11 @@ export const siteConfig = {
   name: 'Khadija Shafiq',
 
   /** Full page title for the home route */
-  title: 'Khadija Shafiq — AI Engineer & Software Engineer',
+  title: 'Khadija Shafiq — Full-Stack AI Developer & Software Engineer',
 
   /** Meta description (160 chars max for SEO) */
   description:
-    'Khadija Shafiq — AI Engineer and Software Engineer building intelligent AI agents, automation, and scalable full-stack systems with modern web development.',
+    'Khadija Shafiq — Full-Stack AI Developer & Software Engineer in Barcelona, Spain. Deep learning research, full-stack web systems, and mobile development.',
 
   /** Canonical base URL — update before deploying */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://yourportfolio.dev',
@@ -19,24 +19,22 @@ export const siteConfig = {
   /** OG image path (place 1200×630 PNG at public/og-image.png) */
   ogImage: '/og-image.png',
 
-  /** Twitter @handle for twitter:creator tag */
-  twitterHandle: '@yourhandle',
-
   /** Meta keywords */
   keywords: [
-    'AI Engineer',
+    'AI Developer',
     'Software Engineer',
     'Machine Learning',
+    'Deep Learning',
     'Full Stack Developer',
+    'Computer Vision',
     'TypeScript',
     'Python',
     'Next.js',
     'React',
     'FastAPI',
-    'LLM',
-    'RAG',
-    'NLP',
-    'Deep Learning',
+    'Django',
+    'PyTorch',
+    'Keras',
     'Portfolio',
   ],
 
@@ -64,25 +62,19 @@ export const navItems: NavItem[] = [
 export const socialLinks: SocialLink[] = [
   {
     platform: 'GitHub',
-    url: 'https://github.com/yourusername',
+    url: 'https://github.com/KS-235',
     icon: 'github',
     label: 'View my code on GitHub',
   },
   {
     platform: 'LinkedIn',
-    url: 'https://linkedin.com/in/yourusername',
+    url: 'https://linkedin.com/in/khadija-shafiq-34396b3a5',
     icon: 'linkedin',
     label: 'Connect on LinkedIn',
   },
   {
-    platform: 'Twitter',
-    url: 'https://twitter.com/yourhandle',
-    icon: 'twitter',
-    label: 'Follow on Twitter / X',
-  },
-  {
     platform: 'Email',
-    url: 'mailto:hello@yourportfolio.dev',
+    url: 'mailto:khadijashafiq2325@gmail.com',
     icon: 'mail',
     label: 'Send me an email',
   },

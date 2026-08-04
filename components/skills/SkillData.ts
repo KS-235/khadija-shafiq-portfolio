@@ -5,6 +5,7 @@ import {
   Code2,
   Database,
   GitBranch,
+  Palette,
   Server,
   Sparkles,
   Wrench,
@@ -36,6 +37,16 @@ import {
   SiVercel,
   SiJupyter,
   SiPostman,
+  SiKeras,
+  SiScikitlearn,
+  SiPhp,
+  SiSupabase,
+  SiAndroidstudio,
+  SiOpenjdk,
+  SiKotlin,
+  SiXampp,
+  SiRender,
+  SiGooglecolab,
 } from 'react-icons/si';
 import type { SkillCategory, SkillLevel } from '@/types';
 
@@ -74,6 +85,18 @@ export const TECH_ICON: Record<string, IconComponent> = {
   vercel: SiVercel,
   jupyter: SiJupyter,
   postman: SiPostman,
+  keras: SiKeras,
+  sklearn: SiScikitlearn,
+  php: SiPhp,
+  sqlserver: Database,
+  supabase: SiSupabase,
+  androidstudio: SiAndroidstudio,
+  java: SiOpenjdk,
+  kotlin: SiKotlin,
+  xampp: SiXampp,
+  render: SiRender,
+  colab: SiGooglecolab,
+  canva: Palette,
 };
 
 export const DEFAULT_TECH_ICON: IconComponent = Code2;
@@ -115,6 +138,18 @@ export const TECH_ACCENT: Record<string, string> = {
   vercel: '#E4E4E7',
   jupyter: '#F37626',
   postman: '#FF6C37',
+  keras: '#D00000',
+  sklearn: '#F7931E',
+  php: '#777BB4',
+  sqlserver: '#CC2927',
+  supabase: '#3ECF8E',
+  androidstudio: '#3DDC84',
+  java: '#007396',
+  kotlin: '#7F52FF',
+  xampp: '#FB7A24',
+  render: '#46E3B7',
+  colab: '#F9AB00',
+  canva: '#00C4CC',
 };
 
 export const DEFAULT_TECH_ACCENT = '#4F46E5';

@@ -35,11 +35,10 @@ export const metadata: Metadata = {
     description: siteConfig.description,
   },
 
-  // Twitter / X card — falls back to app/opengraph-image.tsx for the image
+  // Twitter / X card — falls back to app/opengraph-image.tsx for the image.
+  // No `site`/`creator` handle — no X/Twitter account to attribute.
   twitter: {
     card:        'summary_large_image',
-    site:        siteConfig.twitterHandle,
-    creator:     siteConfig.twitterHandle,
     title:       siteConfig.title,
     description: siteConfig.description,
   },

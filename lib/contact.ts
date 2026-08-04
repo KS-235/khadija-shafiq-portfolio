@@ -1,3 +1,4 @@
+import emailjs from '@emailjs/browser';
 import type { ContactFormData } from '@/types';
 
 export interface SubmitContactFormResult {
@@ -5,44 +6,50 @@ export interface SubmitContactFormResult {
   error?: string;
 }
 
+const SERVICE_ID = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID;
+const TEMPLATE_ID = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID;
+const PUBLIC_KEY = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY;
+
 /**
  * Contact form submission layer — the one function every future backend
  * swap touches. `useContactForm` (hooks/useContactForm.ts) and `ContactForm`
  * only ever call this and read `{ success, error }`; neither knows or cares
- * how the message is actually delivered. Swap the body for EmailJS, Resend,
- * Formspree, or a custom API route and nothing else in the app changes.
+ * how the message is actually delivered.
  *
- * Current implementation simulates a network call — no backend is wired up
- * yet, so the loading/success/error UI can be built and exercised end to
- * end before a real integration exists.
- *
- * @example future EmailJS swap
- * import emailjs from '@emailjs/browser';
- * export async function submitContactForm(data: ContactFormData) {
- *   try {
- *     await emailjs.send(serviceId, templateId, data, publicKey);
- *     return { success: true };
- *   } catch {
- *     return { success: false, error: 'Something went wrong. Please try again.' };
- *   }
- * }
- *
- * @example future custom API route swap
- * export async function submitContactForm(data: ContactFormData) {
- *   const res = await fetch('/api/contact', {
- *     method: 'POST',
- *     headers: { 'Content-Type': 'application/json' },
- *     body: JSON.stringify(data),
- *   });
- *   return res.ok ? { success: true } : { success: false, error: 'Something went wrong. Please try again.' };
- * }
+ * Sends via EmailJS (client-side, no backend needed) straight to the inbox
+ * configured on the EmailJS service — see `.env.local.example` for the three
+ * required IDs. EmailJS's "public key" is designed to be exposed in the
+ * browser bundle (hence `NEXT_PUBLIC_` — it's not a secret, EmailJS enforces
+ * sending limits and allowed origins on their end), so no API route is
+ * needed to keep it hidden.
  */
 export async function submitContactForm(data: ContactFormData): Promise<SubmitContactFormResult> {
-  await new Promise((resolve) => setTimeout(resolve, 1400));
-
   if (!data.email || !data.message) {
     return { success: false, error: 'Please fill in all required fields.' };
   }
 
-  return { success: true };
+  if (!SERVICE_ID || !TEMPLATE_ID || !PUBLIC_KEY) {
+    console.error(
+      'EmailJS is not configured — set NEXT_PUBLIC_EMAILJS_SERVICE_ID, NEXT_PUBLIC_EMAILJS_TEMPLATE_ID, and NEXT_PUBLIC_EMAILJS_PUBLIC_KEY.'
+    );
+    return { success: false, error: 'Something went wrong. Please try again later.' };
+  }
+
+  try {
+    await emailjs.send(
+      SERVICE_ID,
+      TEMPLATE_ID,
+      {
+        from_name: data.fullName,
+        from_email: data.email,
+        company: data.company || 'N/A',
+        subject: data.subject,
+        message: data.message,
+      },
+      { publicKey: PUBLIC_KEY }
+    );
+    return { success: true };
+  } catch {
+    return { success: false, error: 'Something went wrong. Please try again.' };
+  }
 }

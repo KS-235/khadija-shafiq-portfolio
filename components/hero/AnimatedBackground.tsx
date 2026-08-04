@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { cn } from '@/lib/utils';
+import { useIsTouch } from '@/hooks';
 
 interface Blob {
   className: string;
@@ -39,6 +40,13 @@ const BLOBS: Blob[] = [
  * app-level `MotionConfig` in `app/providers.tsx`.
  */
 export function AnimatedBackground() {
+  // Touch devices skip the perpetual rotate/drift animations — the rotating
+  // conic wash covers the whole hero and the blobs use `filter: blur()`,
+  // both of which force a recomposite every frame and are the main source
+  // of scroll jank on phones. Rendered static instead of unmounted, so the
+  // ambient glow still shows.
+  const isTouch = useIsTouch();
+
   return (
     <div className="pointer-events-none absolute inset-0 overflow-hidden">
       {/* Base mesh gradient (static) */}
@@ -51,8 +59,8 @@ export function AnimatedBackground() {
           background:
             'conic-gradient(from 180deg at 50% 50%, rgba(79,70,229,0.12), rgba(6,182,212,0.08), rgba(168,85,247,0.1), rgba(79,70,229,0.12))',
         }}
-        animate={{ rotate: 360 }}
-        transition={{ duration: 60, repeat: Infinity, ease: 'linear' }}
+        animate={isTouch ? undefined : { rotate: 360 }}
+        transition={isTouch ? undefined : { duration: 60, repeat: Infinity, ease: 'linear' }}
       />
 
       {/* Floating blurred blobs */}
@@ -60,8 +68,8 @@ export function AnimatedBackground() {
         <motion.div
           key={i}
           className={cn('glow-orb', blob.className)}
-          animate={{ x: blob.x, y: blob.y }}
-          transition={{ duration: blob.duration, repeat: Infinity, ease: 'easeInOut' }}
+          animate={isTouch ? undefined : { x: blob.x, y: blob.y }}
+          transition={isTouch ? undefined : { duration: blob.duration, repeat: Infinity, ease: 'easeInOut' }}
         />
       ))}
 

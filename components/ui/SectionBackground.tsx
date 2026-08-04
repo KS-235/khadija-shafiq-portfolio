@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { cn } from '@/lib/utils';
+import { useIsTouch } from '@/hooks';
 
 export interface BackgroundBlob {
   /** Position/size/colour utility classes, e.g. "left-[-10%] top-[10%] h-[360px] w-[360px] bg-accent/10" */
@@ -35,6 +36,12 @@ export function SectionBackground({
   noiseOpacity = 60,
   className,
 }: SectionBackgroundProps) {
+  // Touch devices skip the perpetual drift animation on these blurred blobs —
+  // every section renders 2-3 of them, and `filter: blur()` recomposites on
+  // every animation frame, which is the main source of scroll jank on phones.
+  // Rendered static instead of unmounted, so the ambient glow still shows.
+  const isTouch = useIsTouch();
+
   return (
     <div
       className={cn('pointer-events-none absolute inset-0 -z-10 overflow-hidden', className)}
@@ -46,8 +53,8 @@ export function SectionBackground({
         <motion.div
           key={i}
           className={cn('glow-orb', blob.className)}
-          animate={{ x: blob.x, y: blob.y }}
-          transition={{ duration: blob.duration, repeat: Infinity, ease: 'easeInOut' }}
+          animate={isTouch ? undefined : { x: blob.x, y: blob.y }}
+          transition={isTouch ? undefined : { duration: blob.duration, repeat: Infinity, ease: 'easeInOut' }}
         />
       ))}
 

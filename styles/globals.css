@@ -388,3 +388,28 @@
     border-width: 0;
   }
 }
+
+/* ═══════════════════════════════════════════════════════════════
+   TOUCH-DEVICE PERFORMANCE — `backdrop-filter`/`filter: blur()` are
+   expensive to recomposite on mobile GPUs, and this app leans on both
+   heavily (glass cards + ambient glow orbs on every section). Halving
+   the blur radius on touch devices cuts that cost substantially while
+   staying visually close enough that it isn't a redesign — desktop is
+   untouched. Placed after every `@layer` block so it wins the cascade
+   at equal specificity regardless of layer ordering.
+════════════════════════════════════════════════════════════════ */
+@media (hover: none) and (pointer: coarse) {
+  .glass {
+    backdrop-filter: blur(8px) saturate(140%);
+    -webkit-backdrop-filter: blur(8px) saturate(140%);
+  }
+
+  .glass-md {
+    backdrop-filter: blur(14px) saturate(140%);
+    -webkit-backdrop-filter: blur(14px) saturate(140%);
+  }
+
+  .glow-orb {
+    filter: blur(40px);
+  }
+}
